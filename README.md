@@ -1,168 +1,125 @@
-# Chennai Metro 3D
+# Chennai Metro 3D · Digital Twin
 
-**Interactive metro digital twin and simulation platform for Chennai.**
+An interactive 3D digital twin and simulation of the complete Chennai Metro
+network — all five corridors, 146 stations — with a train simulator, a
+first-person Walk Mode, journey planning with fares, and day/night/weather
+environments. Built on open data; no paid services, no API keys, no tracking.
 
-A dark, dashboard-style 3D explorer for the Chennai Metro network, built on real
-OpenStreetMap track geometry and station data. Ride animated trains, focus corridors,
-plan journeys, inspect stations, browse the 2D network map, step inside a coach and try
-simulated camera viewpoints.
+This project began as a rebuild of the earlier Vercel deployment
+(`chennai-metro-3d-tau.vercel.app`) and has since been extended with the
+dataset and simulator concepts of the upstream
+[madesh-ops/chennai-metro-3d](https://github.com/madesh-ops/chennai-metro-3d)
+project (MIT Licence — see Credits). It is an independent visualisation,
+not affiliated with Chennai Metro Rail Limited.
 
-> Independent visualisation, **not affiliated with Chennai Metro Rail Limited (CMRL)**.
-> All train movements are simulated locally in the browser. No live or real-time
-> operational data is shown.
+## Run it
 
----
-
-## Tech stack
-
-| Layer | Choice |
-| --- | --- |
-| Frontend | React 18 + Vite + TypeScript |
-| 3D | Three.js, React Three Fiber, Drei |
-| State | Zustand |
-| Styling | Tailwind CSS + custom CSS design tokens |
-| Icons | Lucide React |
-| Geo data | OpenStreetMap (ODbL), GeoJSON-style baked layers |
-| Fonts | Inter Variable, Space Grotesk (bundled via Fontsource) |
-
-No backend is required - everything runs in the browser from local data.
-
-## Quick start
+Requirements: Node.js 18+ (developed with Node 26 via fnm; on this Windows
+machine use `npm.cmd` if PowerShell blocks `npm.ps1`).
 
 ```bash
 npm install
-npm run dev       # http://localhost:5173
-npm run build     # production build in dist/
-npm run preview   # preview the production build
+npm run dev        # http://localhost:5173
+npm run build      # production build -> dist/
+npm run preview    # serve the production build
 ```
 
-Node 20+ recommended.
+## What's inside
 
-## Features
-
-- **Dark professional dashboard** - top navigation (Overview, Explore, Passenger, Map,
-  Live Cameras), collapsible corridor sidebar, bottom simulation bar, floating camera dock.
-- **Interactive 3D Chennai** - the city is generated from real OSM road, water, park and
-  railway layers, with instanced procedural buildings, trees, streetlights and landmark
-  markers placed at verified coordinates.
-- **Five metro corridors** - Blue (L1), Green (L2), Purple (L3), Yellow (L4), Red (L5)
-  with per-line visibility toggles, corridor focus, interchange identification and
-  elevated viaducts, ground track and surface traces for underground sections.
-- **Animated 3D trains** - multi-coach trains that accelerate, cruise, brake and dwell at
-  platforms along the real alignment, with orientation following the track.
-- **Station exploration** - station search, info panels (coordinates, type, status,
-  nearby landmarks) and camera fly-to / platform views with a detailed station model.
-- **Journey planner** - Dijkstra shortest-path over the station graph, with legs,
-  interchange information, all intermediate stops and distance along OSM track.
-- **2D network map** - zoomable, pannable geographic SVG map with station selection,
-  line toggles, interchange rings and journey highlighting.
-- **Passenger experience** - a 3D train interior with seats, doors, grab handles,
-  lighting and animated seated/standing passengers.
-- **Live cameras** - six simulated 3D viewpoints (city overview, station entrance,
-  platform, train following, airport approach, top view). Clearly labelled as simulated,
-  never as real CCTV.
-- **Day / night** - animated environment lighting, stars, lit windows and streetlights.
-- **Graphics settings** - Low / Medium / High quality, labels, city layer and x-ray toggles.
-- **Playback controls** - play / pause, 0.5×-4× speed, time-of-day timeline.
-
-## Controls
-
-| Action | Control |
+| Tab | What it does |
 | --- | --- |
-| Orbit | Left-drag (rotate mode) |
-| Pan | Right-drag / left-drag in pan mode |
-| Zoom | Scroll wheel or the + / - dock buttons |
-| Reset camera | Dock reset button or `0` |
-| Top view | Dock map button or `T` |
-| Perspective view | `P` |
-| Follow a train | Dock train button or `F` |
-| Zoom in / out | `+` / `-` |
-| Station | Click a station in 3D, the sidebar, the map or search |
+| **Overview** | Network totals (5 lines · 146 stations · 16 interchanges · ~171 km modelled), line status, simulated departures, journey planner, station detail |
+| **Explore** | 3D digital twin on the real OSM alignment: search stations (English/Tamil/aliases), show/hide or focus corridors, click stations to inspect (previous/next, sequence, accuracy/source), time-of-day scrubber, play/pause + 1×–8× speed, day/night lighting |
+| **Simulator** | Ride any of the 6 routes (Line 1, Line 2, Line 4 west **Poonamallee Bypass–Vadapalani** with its 11 served + 6 pass-through stations, and preview rides for Line 3, Line 4-east, Line 5). Acceleration/braking/dwell/doors, speed sections (Porur Jn–Vadapalani 40 km/h reported), Cinematic/Driver/Passenger/Free cameras, announcements |
+| **Walk** | First-person generic elevated station: street entrance → ticket counter (fare by distance band) → fare gates → escalator → platform → board the train. WASD + drag-look + mobile joystick, collision, gate blocking until ticket is scanned |
+| **Passenger** | Simulated coach interior (seating, grab rails/straps, passengers) |
+| **Map** | 2D geographic network map from the track alignments: drag pan, scroll zoom, station click, dashed under-construction lines |
+| **Live Cameras** | Simulated camera viewpoints (City Overview, Chennai Central entrance, Alandur platform, Train Following, Airport Approach, Network Top View) — “Simulated · not CCTV” |
+
+Plus: a **Journey Planner** (shortest path over the station graph with
+legs/transfers/distance/estimated time and distance-band fare — ₹10–50
+slabs marked *approximate*, 20% digital discount *verified* upstream;
+preview sections are labelled not-yet-applicable), **weather**
+(clear/cloudy/rain), and **sound** (generated train hum, door chimes and
+English/Tamil announcements via `speechSynthesis` — Tamil is spoken only
+if the browser has a Tamil voice; Tamil text is always shown).
+
+## Data & accuracy
+
+`src/data/metro.json` is generated from the upstream project's data by
+`scripts/import-upstream-data.mjs`:
+
+- `network.json` — OpenStreetMap track alignments, structures
+  (elevated/underground/at-grade) and station nodes (snapshot 2026-10-05)
+- `stations.json` — 146 curated stations: English/Tamil names, aliases,
+  type, service (stop/pass), coordinates and notes
+- `routes.json` — 5 corridors, 6 routes, lengths, status, headway, fares
+- `tracks.json` — rolling stock (Alstom Metropolis, 3 cars, 67.8 m,
+  80 km/h operating) and operations (accel 1.0 m/s², brake 0.85 m/s²,
+  dwell 22 s — all *assumed* typical values, not CMRL-published)
+
+Every station carries an **accuracy classification** (Verified OSM /
+Verified station coordinates / Approximate) and a source, shown in the
+station detail panel. 64 of 146 positions are approximate (interpolated
+or locality/bus-stop placements, mostly on Lines 3/5). See
+[`docs/STATION_COMPLETENESS.md`](docs/STATION_COMPLETENESS.md) for the
+per-corridor counts, interchange list, CMRL-map cross-check (145/146
+names found; the miss is the map's “Chennai Airport” abbreviation) and
+known naming differences between sources. Regenerate/verify with:
+
+```bash
+node scripts/import-upstream-data.mjs <upstream-src-data-dir>
+node scripts/check-stations.mjs [cmrl-map-text.txt]
+```
+
+See [`docs/AUDIT.md`](docs/AUDIT.md) for the Phase-1 audit against the
+upstream repo/live app/CMRL map and the feature inventory.
 
 ## Project structure
 
 ```
+index.html                  Vite entry, title/meta
+scripts/
+  import-upstream-data.mjs  upstream JSON -> src/data/metro.json
+  check-stations.mjs        station completeness checker
+docs/
+  AUDIT.md                  repo/live-app audit + feature inventory
+  STATION_COMPLETENESS.md   station verification report
 src/
-  data/network.json        baked lines, stations, track alignment
-  data/network.ts          typed accessors, projections, graph helpers
-  lib/geo.ts               geographic projection (origin: Chennai Central)
-  lib/graph.ts             metro graph + Dijkstra journey planner
-  lib/simulation.ts        train physics / dwell / direction engine
-  store/useStore.ts        Zustand app state
-  hooks/                   simulation polling, city data loading
-  components/layout/       Header, Sidebar, BottomControls, CameraDock
-  components/three/        Scene, ChennaiCity, MetroNetwork, MetroTrain,
-                           TrainInterior, Lighting, CameraRig
-  components/dashboard/    Overview, RoutePlanner, StationInformation,
-                           NetworkMap, PassengerView, CameraView, Settings
-public/
-  data/chennai-city.json   roads, water, parks, railways, coastline, landmarks
-scripts/                   data baking and QA tooling (see below)
+  main.jsx / App.jsx        App shell, tabs, simulator + walk state
+  styles.css                Dark “ink” UI theme
+  data/metro.json           Lines, stations, routes, simulator params, fares
+  lib/metro.js              Projection, stats, search, Dijkstra graph,
+                            buildRouteJourney(), fare slabs
+  lib/sound.js              Generated audio: hum, chimes, announcements
+  lib/walkInput.js          Shared joystick input (mutable, no re-renders)
+  lib/viewpoints.js         "Live camera" presets
+  three/MetroCanvas.jsx     Three.js scene: tracks, stations, trains,
+                            simulator engine + cameras, walk station,
+                            coach interior, city, rain, day/night
+  components/               Header, NetworkPanel, JourneyPlanner,
+                            StationDetail, Timeline, SettingsPanel,
+                            CameraViews, MapView, OverviewDashboard,
+                            SimulatorPanel, WalkHud
 ```
 
-## Data & accuracy
+## Tech & performance notes
 
-**Track and city geometry** come from OpenStreetMap (snapshot December 2026) and are
-© OpenStreetMap contributors, licensed under the **ODbL**. Station names and line
-ordering were cross-checked against the Wikipedia line articles (CC BY-SA 4.0).
+React 18 · Vite 6 · Three.js (imperative scene, OrbitControls from
+`three/addons`) · lucide-react · plain CSS. Trains, station buildings and
+track ribbons are exaggerated in scale so they remain readable at city
+scale; the simulator train follows the real alignment with station
+stopping positions measured along it. The procedural city blocks are
+stylised — the upstream OSM building-tile pipeline (worker-streamed
+1 km tiles, landmarks, traffic) is **not** ported here; see Phase 4 note
+in `docs/AUDIT.md`.
 
-Honest notes on what is verified vs. approximated:
+## Credits & licences
 
-- Station coordinates are real OSM coordinates wherever the station exists in OSM.
-- **41 under-construction stations** (Phase 2) have no mapped OSM station node. Their
-  positions are derived from nearby OSM place features or interpolated along the
-  verified line geometry. They are stored with `approximate: true` and the station panel
-  displays an "Approx. location" notice. Never presented as surveyed positions.
-- **Yellow Line track** is only fully mapped in OSM for part of its length; the missing
-  section is bridged through the verified station coordinates (marked as schematic in
-  the baked data).
-- **Underground sections** keep their exact geographic x/z position but are drawn as
-  surface-level dashed traces in the city view so trains stay visible. Underground
-  stations also show a cutaway platform model when focused.
-- **Line status** reflects the October 2026 network: Blue and Green operational, Yellow
-  partially operational (Poonamallee Bypass - Vadapalani), Purple and Red under
-  construction.
-- **Train movement is a local simulation** using acceleration/braking curves and fixed
-  dwell times - not a timetable and not real-time data. Journey durations are
-  deliberately not shown because no verified timetable is used.
-- City buildings are procedural (instanced boxes) seeded around the real road network -
-  they are representative urban massing, not real individual buildings.
-- Landmark markers are stylised representations placed at Wikipedia coordinates.
-
-## Performance
-
-Targeted at laptops (integrated graphics to an RTX 3050):
-
-- Instanced buildings / trees / streetlights (single draw call each).
-- Merged road ribbons and track decks; shared train geometries.
-- Quality presets control pixel ratio, shadows and city detail density.
-- Only ~60-70 draw calls for the full scene.
-- City layers load lazily; heavy geometry is memoised.
-
-## Regenerating the data (optional)
-
-`scripts/` contains the Python pipeline used during development:
-
-```bash
-python scripts/bake.py          # OSM metro relations + Wikipedia lists -> src/data/network.json
-python scripts/bake_city.py     # OSM city extract -> public/data/chennai-city.json
-```
-
-The raw OSM extracts in `scripts/raw/` are the December 2026 downloads from the
-Overpass API and can be re-fetched with the queries documented in the scripts.
-
-## QA tooling
-
-With the dev server running and `playwright-core` installed (uses the local Chrome):
-
-```bash
-node scripts/test.mjs       # 28 end-to-end interaction checks
-node scripts/shots2.mjs     # captures screenshots of every tab into shots/
-```
-
-## Licence / credits
-
-- Map data © OpenStreetMap contributors, **ODbL**.
-- Station names/line facts: Wikipedia, **CC BY-SA 4.0**.
-- Fonts: Inter and Space Grotesk, SIL Open Font License.
-- Built with Three.js, React Three Fiber, Drei, Zustand, Tailwind CSS and Lucide.
+- Network, station and route data imported from
+  [madesh-ops/chennai-metro-3d](https://github.com/madesh-ops/chennai-metro-3d)
+  — MIT Licence © madesh-ops and Chennai Metro 3D contributors.
+- Map data © OpenStreetMap contributors (ODbL) · Station names/lists:
+  Wikipedia (CC BY-SA 4.0) · Official names/status cross-checked against
+  the CMRL Phase I & II map.
+- No audio assets are used: all sound is synthesised in-browser.

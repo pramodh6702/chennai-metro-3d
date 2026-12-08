@@ -1,6 +1,4 @@
-node_modules
-dist
-shots
-scripts/raw
+node_modules/
+dist/
 *.local
 .DS_Store
