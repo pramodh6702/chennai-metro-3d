@@ -5,13 +5,6 @@ network — all five corridors, 146 stations — with a train simulator, a
 first-person Walk Mode, journey planning with fares, and day/night/weather
 environments. Built on open data; no paid services, no API keys, no tracking.
 
-This project began as a rebuild of the earlier Vercel deployment
-(`chennai-metro-3d-tau.vercel.app`) and has since been extended with the
-dataset and simulator concepts of the upstream
-[madesh-ops/chennai-metro-3d](https://github.com/madesh-ops/chennai-metro-3d)
-project (MIT Licence — see Credits). It is an independent visualisation,
-not affiliated with Chennai Metro Rail Limited.
-
 ## Run it
 
 Requirements: Node.js 18+ (developed with Node 26 via fnm; on this Windows
@@ -115,10 +108,6 @@ stylised — the upstream OSM building-tile pipeline (worker-streamed
 in `docs/AUDIT.md`.
 
 ## Credits & licences
-
-- Network, station and route data imported from
-  [madesh-ops/chennai-metro-3d](https://github.com/madesh-ops/chennai-metro-3d)
-  — MIT Licence © madesh-ops and Chennai Metro 3D contributors.
 - Map data © OpenStreetMap contributors (ODbL) · Station names/lists:
   Wikipedia (CC BY-SA 4.0) · Official names/status cross-checked against
   the CMRL Phase I & II map.
