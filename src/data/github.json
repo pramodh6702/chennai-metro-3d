@@ -1,0 +1,31 @@
+{
+  "fetchedAt": "2026-12-11T04:01:03.455Z",
+  "stars": 16,
+  "forks": 7,
+  "contributors": [
+    {
+      "login": "madesh-ops",
+      "avatar": "https://avatars.githubusercontent.com/u/63498607?v=4",
+      "url": "https://github.com/madesh-ops",
+      "commits": 59
+    },
+    {
+      "login": "dharunashokkumar",
+      "avatar": "https://avatars.githubusercontent.com/u/177456969?v=4",
+      "url": "https://github.com/dharunashokkumar",
+      "commits": 5
+    },
+    {
+      "login": "GURUMITHRAN-15",
+      "avatar": "https://avatars.githubusercontent.com/u/252415058?v=4",
+      "url": "https://github.com/GURUMITHRAN-15",
+      "commits": 3
+    },
+    {
+      "login": "Pradeesh890",
+      "avatar": "https://avatars.githubusercontent.com/u/132539023?v=4",
+      "url": "https://github.com/Pradeesh890",
+      "commits": 1
+    }
+  ]
+}
