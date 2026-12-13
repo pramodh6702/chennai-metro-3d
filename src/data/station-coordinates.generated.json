@@ -1,0 +1,717 @@
+{
+  "generatedAt": "2026-12-10T17:09:08.204Z",
+  "source": "Wikipedia/Wikidata coordinates validated against compiled anchors (ODbL / CC BY-SA attribution in README).",
+  "precisionNote": "Coordinates marked approximate are compiled/interpolated to roughly 100-250 m and are for visualisation only.",
+  "stations": {
+    "adambakkam": {
+      "lat": 12.999,
+      "lon": 80.2,
+      "source": "approximate"
+    },
+    "adyar-depot": {
+      "lat": 13.006,
+      "lon": 80.256,
+      "source": "approximate"
+    },
+    "adyar-junction": {
+      "lat": 13.013,
+      "lon": 80.26,
+      "source": "approximate"
+    },
+    "ag-dms": {
+      "lat": 13.0512,
+      "lon": 80.2515,
+      "source": "approximate"
+    },
+    "alandur": {
+      "lat": 13.004202,
+      "lon": 80.201471,
+      "source": "wikipedia"
+    },
+    "alapakkam": {
+      "lat": 13.0382,
+      "lon": 80.1636,
+      "source": "approximate"
+    },
+    "alwarpet": {
+      "lat": 13.0381,
+      "lon": 80.2599,
+      "source": "wikipedia"
+    },
+    "alwarthirunagar": {
+      "lat": 13.0463,
+      "lon": 80.1887,
+      "source": "approximate"
+    },
+    "anna-flyover": {
+      "lat": 13.0575,
+      "lon": 80.253,
+      "source": "approximate"
+    },
+    "anna-nagar-east": {
+      "lat": 13.084654,
+      "lon": 80.219518,
+      "source": "approximate"
+    },
+    "anna-nagar-kv": {
+      "lat": 13.08,
+      "lon": 80.201,
+      "source": "approximate"
+    },
+    "anna-nagar-tower": {
+      "lat": 13.0866,
+      "lon": 80.213,
+      "source": "approximate"
+    },
+    "anna-nagar-west": {
+      "lat": 13.091,
+      "lon": 80.207,
+      "source": "approximate"
+    },
+    "arumbakkam": {
+      "lat": 13.062222,
+      "lon": 80.211667,
+      "source": "wikipedia"
+    },
+    "ashok-nagar": {
+      "lat": 13.035483,
+      "lon": 80.211329,
+      "source": "wikipedia"
+    },
+    "assisi-nagar": {
+      "lat": 13.152,
+      "lon": 80.237,
+      "source": "approximate"
+    },
+    "ayanavaram": {
+      "lat": 13.105,
+      "lon": 80.243,
+      "source": "approximate"
+    },
+    "bharathidasan-road": {
+      "lat": 13.0354,
+      "lon": 80.2547,
+      "source": "wikipedia"
+    },
+    "boat-club": {
+      "lat": 13.0291,
+      "lon": 80.2481,
+      "source": "wikipedia"
+    },
+    "butt-road": {
+      "lat": 13.009,
+      "lon": 80.194,
+      "source": "approximate"
+    },
+    "central": {
+      "lat": 13.081428,
+      "lon": 80.272907,
+      "source": "approximate"
+    },
+    "chennai-airport": {
+      "lat": 12.980806,
+      "lon": 80.164197,
+      "source": "wikipedia"
+    },
+    "chennai-trade-centre": {
+      "lat": 13.014,
+      "lon": 80.184,
+      "source": "approximate"
+    },
+    "chetpet": {
+      "lat": 13.07,
+      "lon": 80.2445,
+      "source": "approximate"
+    },
+    "classical-tamil-institute": {
+      "lat": 12.918,
+      "lon": 80.216,
+      "source": "approximate"
+    },
+    "cmbt": {
+      "lat": 13.0685,
+      "lon": 80.2041,
+      "source": "wikipedia"
+    },
+    "dr-radhakrishnan-salai": {
+      "lat": 13.05,
+      "lon": 80.27,
+      "source": "approximate"
+    },
+    "echangadu": {
+      "lat": 12.965,
+      "lon": 80.197,
+      "source": "approximate"
+    },
+    "egmore": {
+      "lat": 13.0788,
+      "lon": 80.261,
+      "source": "approximate"
+    },
+    "ekkattuthangal": {
+      "lat": 13.017128,
+      "lon": 80.205302,
+      "source": "wikipedia"
+    },
+    "elcot": {
+      "lat": 12.909,
+      "lon": 80.222,
+      "source": "approximate"
+    },
+    "gandhi-nagar": {
+      "lat": 12.872,
+      "lon": 80.246,
+      "source": "approximate"
+    },
+    "government-estate": {
+      "lat": 13.0718,
+      "lon": 80.272,
+      "source": "approximate"
+    },
+    "greenways-road": {
+      "lat": 13.023,
+      "lon": 80.264,
+      "source": "approximate"
+    },
+    "guindy": {
+      "lat": 13.009262,
+      "lon": 80.213189,
+      "source": "wikipedia"
+    },
+    "high-court": {
+      "lat": 13.0963,
+      "lon": 80.2851,
+      "source": "approximate"
+    },
+    "iyyapanthangal": {
+      "lat": 13.03811,
+      "lon": 80.13535,
+      "source": "approximate"
+    },
+    "kaladipet": {
+      "lat": 13.1581,
+      "lon": 80.2992,
+      "source": "approximate"
+    },
+    "kandanchavadi": {
+      "lat": 12.976,
+      "lon": 80.24,
+      "source": "approximate"
+    },
+    "karambakkam": {
+      "lat": 13.0396,
+      "lon": 80.1702,
+      "source": "approximate"
+    },
+    "karapakkam": {
+      "lat": 12.935,
+      "lon": 80.227,
+      "source": "approximate"
+    },
+    "karayanchavadi": {
+      "lat": 13.044,
+      "lon": 80.1135,
+      "source": "approximate"
+    },
+    "kattupakkam": {
+      "lat": 13.04241,
+      "lon": 80.12456,
+      "source": "approximate"
+    },
+    "kellys": {
+      "lat": 13.0735,
+      "lon": 80.252,
+      "source": "approximate"
+    },
+    "kilkattalai": {
+      "lat": 12.972,
+      "lon": 80.196,
+      "source": "approximate"
+    },
+    "kilpauk": {
+      "lat": 13.0772,
+      "lon": 80.2422,
+      "source": "approximate"
+    },
+    "kodambakkam": {
+      "lat": 13.05251,
+      "lon": 80.23121,
+      "source": "approximate"
+    },
+    "kodambakkam-powerhouse": {
+      "lat": 13.0555,
+      "lon": 80.2225,
+      "source": "approximate"
+    },
+    "kolathur-junction": {
+      "lat": 13.124,
+      "lon": 80.22,
+      "source": "approximate"
+    },
+    "kovilambakkam": {
+      "lat": 12.957,
+      "lon": 80.199,
+      "source": "approximate"
+    },
+    "koyambedu": {
+      "lat": 13.0736,
+      "lon": 80.1948,
+      "source": "wikipedia"
+    },
+    "koyambedu-market": {
+      "lat": 13.067,
+      "lon": 80.191,
+      "source": "approximate"
+    },
+    "kumananchavadi": {
+      "lat": 13.04476,
+      "lon": 80.11866,
+      "source": "approximate"
+    },
+    "kutchery-road": {
+      "lat": 13.03451,
+      "lon": 80.27276,
+      "source": "wikipedia"
+    },
+    "lic": {
+      "lat": 13.0648,
+      "lon": 80.2648,
+      "source": "approximate"
+    },
+    "lighthouse": {
+      "lat": 13.0417,
+      "lon": 80.2797,
+      "source": "wikipedia"
+    },
+    "little-mount": {
+      "lat": 13.0135,
+      "lon": 80.229,
+      "source": "approximate"
+    },
+    "madhavaram-bus-terminus": {
+      "lat": 13.144,
+      "lon": 80.226,
+      "source": "approximate"
+    },
+    "madhavaram-high-road": {
+      "lat": 13.144,
+      "lon": 80.245,
+      "source": "approximate"
+    },
+    "madhavaram-milk-colony": {
+      "lat": 13.1497,
+      "lon": 80.2415,
+      "source": "wikipedia"
+    },
+    "madipakkam": {
+      "lat": 12.98,
+      "lon": 80.197,
+      "source": "approximate"
+    },
+    "manapakkam": {
+      "lat": 13.022,
+      "lon": 80.18,
+      "source": "approximate"
+    },
+    "mandaveli": {
+      "lat": 13.0318,
+      "lon": 80.265,
+      "source": "approximate"
+    },
+    "manjambakkam": {
+      "lat": 13.149,
+      "lon": 80.232,
+      "source": "approximate"
+    },
+    "mannadi": {
+      "lat": 13.1068,
+      "lon": 80.2873,
+      "source": "approximate"
+    },
+    "medavakkam-i": {
+      "lat": 12.943,
+      "lon": 80.203,
+      "source": "approximate"
+    },
+    "medavakkam-ii": {
+      "lat": 12.936,
+      "lon": 80.205,
+      "source": "approximate"
+    },
+    "meenambakkam": {
+      "lat": 12.987664,
+      "lon": 80.176459,
+      "source": "wikipedia"
+    },
+    "mettukuppam": {
+      "lat": 12.953,
+      "lon": 80.236,
+      "source": "approximate"
+    },
+    "moolakadai": {
+      "lat": 13.137,
+      "lon": 80.25,
+      "source": "approximate"
+    },
+    "mugalivakkam": {
+      "lat": 13.0321,
+      "lon": 80.1638,
+      "source": "approximate"
+    },
+    "nandanam": {
+      "lat": 13.031651,
+      "lon": 80.241043,
+      "source": "approximate"
+    },
+    "nanganallur-road": {
+      "lat": 12.9975,
+      "lon": 80.193,
+      "source": "approximate"
+    },
+    "natesan-nagar": {
+      "lat": 13.06,
+      "lon": 80.196,
+      "source": "approximate"
+    },
+    "navallur": {
+      "lat": 12.862,
+      "lon": 80.247,
+      "source": "approximate"
+    },
+    "nehru-nagar": {
+      "lat": 12.982,
+      "lon": 80.242,
+      "source": "approximate"
+    },
+    "nehru-park": {
+      "lat": 13.0755,
+      "lon": 80.251,
+      "source": "approximate"
+    },
+    "new-washermanpet": {
+      "lat": 13.1428,
+      "lon": 80.2948,
+      "source": "approximate"
+    },
+    "nungambakkam": {
+      "lat": 13.0625,
+      "lon": 80.2445,
+      "source": "approximate"
+    },
+    "okkiyam-thoraipakkam": {
+      "lat": 12.928,
+      "lon": 80.23,
+      "source": "approximate"
+    },
+    "okkiyampet": {
+      "lat": 12.94,
+      "lon": 80.23,
+      "source": "approximate"
+    },
+    "otteri": {
+      "lat": 13.096,
+      "lon": 80.245,
+      "source": "approximate"
+    },
+    "pachaiyappas-college": {
+      "lat": 13.0763,
+      "lon": 80.2333,
+      "source": "approximate"
+    },
+    "panagal-park": {
+      "lat": 13.04076,
+      "lon": 80.23336,
+      "source": "wikipedia"
+    },
+    "pattalam": {
+      "lat": 13.089,
+      "lon": 80.2465,
+      "source": "approximate"
+    },
+    "perambur": {
+      "lat": 13.114,
+      "lon": 80.244,
+      "source": "approximate"
+    },
+    "perambur-barracks-road": {
+      "lat": 13.084,
+      "lon": 80.248,
+      "source": "approximate"
+    },
+    "perambur-market": {
+      "lat": 13.122,
+      "lon": 80.248,
+      "source": "approximate"
+    },
+    "perumbakkam": {
+      "lat": 12.90766,
+      "lon": 80.19989,
+      "source": "wikipedia"
+    },
+    "perungudi": {
+      "lat": 12.969,
+      "lon": 80.24,
+      "source": "approximate"
+    },
+    "poonamallee-bus-stand": {
+      "lat": 13.05082,
+      "lon": 80.0955,
+      "source": "wikipedia"
+    },
+    "poonamallee-bypass": {
+      "lat": 13.048,
+      "lon": 80.0818,
+      "source": "wikipedia"
+    },
+    "poonamallee-government-hospital": {
+      "lat": 13.04978,
+      "lon": 80.10218,
+      "source": "wikipedia"
+    },
+    "porur-bypass": {
+      "lat": 13.03628,
+      "lon": 80.15017,
+      "source": "wikipedia"
+    },
+    "porur-junction": {
+      "lat": 13.03587,
+      "lon": 80.15683,
+      "source": "approximate"
+    },
+    "ptc-colony": {
+      "lat": 12.946,
+      "lon": 80.233,
+      "source": "approximate"
+    },
+    "purasaiwakkam": {
+      "lat": 13.079,
+      "lon": 80.25,
+      "source": "approximate"
+    },
+    "ramapuram": {
+      "lat": 13.029,
+      "lon": 80.176,
+      "source": "approximate"
+    },
+    "retteri-junction": {
+      "lat": 13.131,
+      "lon": 80.217,
+      "source": "approximate"
+    },
+    "royapettah": {
+      "lat": 13.0547,
+      "lon": 80.2642,
+      "source": "wikipedia"
+    },
+    "saidapet": {
+      "lat": 13.02155,
+      "lon": 80.22737,
+      "source": "approximate"
+    },
+    "saligramam": {
+      "lat": 13.048,
+      "lon": 80.201,
+      "source": "approximate"
+    },
+    "sembiyum": {
+      "lat": 13.13,
+      "lon": 80.254,
+      "source": "approximate"
+    },
+    "semmancheri-i": {
+      "lat": 12.885,
+      "lon": 80.241,
+      "source": "approximate"
+    },
+    "semmancheri-ii": {
+      "lat": 12.879,
+      "lon": 80.244,
+      "source": "approximate"
+    },
+    "shastri-nagar": {
+      "lat": 13.138,
+      "lon": 80.222,
+      "source": "approximate"
+    },
+    "shenoy-nagar": {
+      "lat": 13.0785,
+      "lon": 80.2254,
+      "source": "approximate"
+    },
+    "sholinganallur": {
+      "lat": 12.9012,
+      "lon": 80.22794,
+      "source": "wikipedia"
+    },
+    "sholinganallur-lake-i": {
+      "lat": 12.896,
+      "lon": 80.233,
+      "source": "approximate"
+    },
+    "sholinganallur-lake-ii": {
+      "lat": 12.891,
+      "lon": 80.237,
+      "source": "approximate"
+    },
+    "sipcot-1": {
+      "lat": 12.84,
+      "lon": 80.228,
+      "source": "approximate"
+    },
+    "sipcot-2": {
+      "lat": 12.832,
+      "lon": 80.221,
+      "source": "approximate"
+    },
+    "sir-theagaraya-college": {
+      "lat": 13.1264,
+      "lon": 80.291,
+      "source": "approximate"
+    },
+    "siruseri": {
+      "lat": 12.848,
+      "lon": 80.235,
+      "source": "approximate"
+    },
+    "srinivasa-nagar": {
+      "lat": 13.114,
+      "lon": 80.215,
+      "source": "approximate"
+    },
+    "st-thomas-mount": {
+      "lat": 12.994722,
+      "lon": 80.198889,
+      "source": "wikipedia"
+    },
+    "sterling-road": {
+      "lat": 13.0565,
+      "lon": 80.2475,
+      "source": "approximate"
+    },
+    "taramani": {
+      "lat": 12.988,
+      "lon": 80.245,
+      "source": "approximate"
+    },
+    "teynampet": {
+      "lat": 13.0438,
+      "lon": 80.2455,
+      "source": "approximate"
+    },
+    "thelliyaragaram": {
+      "lat": 13.03691,
+      "lon": 80.14173,
+      "source": "wikipedia"
+    },
+    "thirumangalam": {
+      "lat": 13.0852,
+      "lon": 80.2067,
+      "source": "approximate"
+    },
+    "thirumayilai": {
+      "lat": 13.0368,
+      "lon": 80.2676,
+      "source": "wikipedia"
+    },
+    "thiruvanmiyur": {
+      "lat": 12.998,
+      "lon": 80.257,
+      "source": "approximate"
+    },
+    "thoraipakkam": {
+      "lat": 12.96,
+      "lon": 80.238,
+      "source": "approximate"
+    },
+    "thousand-lights": {
+      "lat": 13.0586,
+      "lon": 80.2586,
+      "source": "approximate"
+    },
+    "tiruvottriyur": {
+      "lat": 13.1666,
+      "lon": 80.3013,
+      "source": "approximate"
+    },
+    "tiruvottriyur-theradi": {
+      "lat": 13.1747,
+      "lon": 80.3032,
+      "source": "approximate"
+    },
+    "tollgate": {
+      "lat": 13.1501,
+      "lon": 80.2968,
+      "source": "approximate"
+    },
+    "tondiarpet": {
+      "lat": 13.1342,
+      "lon": 80.2926,
+      "source": "approximate"
+    },
+    "ullagaram": {
+      "lat": 12.987,
+      "lon": 80.201,
+      "source": "approximate"
+    },
+    "vadapalani": {
+      "lat": 13.0505,
+      "lon": 80.21208,
+      "source": "wikipedia"
+    },
+    "valasaravakkam": {
+      "lat": 13.0422,
+      "lon": 80.1804,
+      "source": "approximate"
+    },
+    "vanuvampet": {
+      "lat": 12.993,
+      "lon": 80.204,
+      "source": "approximate"
+    },
+    "vellakkal": {
+      "lat": 12.95,
+      "lon": 80.201,
+      "source": "approximate"
+    },
+    "velmurugan-nagar": {
+      "lat": 13.147,
+      "lon": 80.229,
+      "source": "approximate"
+    },
+    "villivakkam-bus-terminus": {
+      "lat": 13.108,
+      "lon": 80.211,
+      "source": "approximate"
+    },
+    "villivakkam-cth-road": {
+      "lat": 13.104,
+      "lon": 80.208,
+      "source": "approximate"
+    },
+    "virugambakkam": {
+      "lat": 13.052,
+      "lon": 80.197,
+      "source": "approximate"
+    },
+    "virugambakkam-south": {
+      "lat": 13.0435,
+      "lon": 80.195,
+      "source": "approximate"
+    },
+    "washermanpet": {
+      "lat": 13.1178,
+      "lon": 80.2893,
+      "source": "approximate"
+    },
+    "wimco-nagar": {
+      "lat": 13.181,
+      "lon": 80.3058,
+      "source": "approximate"
+    },
+    "wimco-nagar-depot": {
+      "lat": 13.1868,
+      "lon": 80.31,
+      "source": "approximate"
+    }
+  }
+}
