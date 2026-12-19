@@ -7,6 +7,7 @@ import {
   buildCarInterior,
   doorIndicatorColor,
   doorLeafOffset,
+  interiorYaw,
   type InteriorPart,
 } from "@/sim/trainInterior";
 
@@ -120,6 +121,22 @@ describe("train interior layout", () => {
     expect(plain.shells.some((part) => part.id === "gangway-lintel-rear")).toBe(true);
     expect(cab.shells.some((part) => part.id === "gangway-lintel-front")).toBe(false);
     expect(cab.shells.some((part) => part.id === "gangway-lintel-rear")).toBe(false);
+  });
+
+  it("turns the saloon around for reverse-running trains", () => {
+    expect(interiorYaw(1)).toBe(0);
+    const flip = Math.cos(interiorYaw(-1));
+    expect(flip).toBeCloseTo(-1, 9);
+    expect(Math.sin(interiorYaw(-1))).toBeCloseTo(0, 9);
+
+    // The cab windscreen is built at +x; a reverse train leads with -x, so the
+    // flip has to land it on the other end of the car.
+    const cab = buildCarInterior({ leadingCab: true }).glass.find(
+      (part) => part.id === "cab-windscreen",
+    );
+    if (!cab) throw new Error("interior layout is missing the cab windscreen");
+    expect(cab.position[0]).toBeGreaterThan(0);
+    expect(cab.position[0] * flip).toBeLessThan(0);
   });
 
   it("is deterministic and does not mutate its options", () => {

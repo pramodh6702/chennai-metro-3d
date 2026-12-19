@@ -337,6 +337,15 @@ export function doorLeafOffset(progress: number): number {
   return CAR_INTERIOR.doorLeafTravel * clamp(progress, 0, 1);
 }
 
+/**
+ * Y rotation for the interior group. Cars are laid out with the cab at local
+ * +x, but reverse-running trains lead with the other end, so the saloon is
+ * turned to keep the windscreen (and tail wall) at the correct end.
+ */
+export function interiorYaw(direction: 1 | -1): number {
+  return direction === 1 ? 0 : Math.PI;
+}
+
 /** Indicator colour: green once the doors are releasing, red while locked. */
 export function doorIndicatorColor(phase: DoorPhase): string {
   switch (phase) {

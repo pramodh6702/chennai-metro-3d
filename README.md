@@ -120,7 +120,7 @@ src/
                            environment, tiles, camera, walking)
   store/useMetroStore.ts   Zustand stores for simulation and UI state
 scripts/fetch-station-coordinates.mjs
-tests/                     73 Vitest tests
+tests/                     74 Vitest tests
 ```
 
 Design rules that keep it maintainable:
@@ -156,7 +156,7 @@ Design rules that keep it maintainable:
 ## Tests
 
 ```bash
-npm test          # 73 tests
+npm test          # 74 tests
 npm run typecheck
 npm run lint
 npm run build

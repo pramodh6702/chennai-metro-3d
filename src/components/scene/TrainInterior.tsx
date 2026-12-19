@@ -10,6 +10,7 @@ import {
   buildCarInterior,
   doorIndicatorColor,
   doorLeafOffset,
+  interiorYaw,
   type CarInteriorLayout,
   type InteriorPart,
   type InteriorPole,
@@ -145,6 +146,7 @@ export function TrainInterior({
     [leadingCab, tailWall],
   );
   const leafRefs = useRef<(THREE.Mesh | null)[]>([]);
+  const groupRef = useRef<THREE.Group>(null);
   const phaseRef = useRef<DoorPhase | null>(null);
 
   const indicatorMaterial = useMemo(
@@ -165,6 +167,9 @@ export function TrainInterior({
     const progress = train ? train.doors.progress : 0;
     const offset = doorLeafOffset(progress);
 
+    const group = groupRef.current;
+    if (group && train) group.rotation.y = interiorYaw(train.direction);
+
     layout.doorLeaves.forEach((leaf, index) => {
       const mesh = leafRefs.current[index];
       if (!mesh) return;
@@ -182,7 +187,7 @@ export function TrainInterior({
   });
 
   return (
-    <group>
+    <group ref={groupRef}>
       <Boxes parts={layout.shells} material={shellMaterial} />
       <Boxes parts={layout.glass} material={glassMaterial} />
       <Boxes parts={layout.benches} material={benchMaterial} />
